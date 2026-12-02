@@ -156,22 +156,15 @@ Continuous Learning: Growing through projects, research and international collab
 &#x20; \<img src="[https://streak-stats.demolab.com?user=wassimzili&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=wassimzili\&theme=transparent\&hide_border=true)" alt="GitHub contribution streak" />
 \</p>
 
-## 🤝 Let's Connect
+🤝 Let's Connect
 
-I'm always interested in connecting with developers, researchers, IEEE members and people passionate about technology and innovation.
+I'm always open to connecting with developers, researchers, IEEE members and technology enthusiasts to exchange ideas, collaborate and create meaningful impact.
 
-| Platform             | Link                                                                       |
-| -------------------- | -------------------------------------------------------------------------- |
-| **LinkedIn**         | [linkedin.com/in/zili-wassim](https://www.linkedin.com/in/zili-wassim/)    |
-| **GitHub**           | [github.com/wassimzili](https://github.com/wassimzili)                     |
-| **IEEE Xplore**      | [Author Profile](https://ieeexplore.ieee.org/author/376837484277400)       |
-| **ORCID**            | [0009-0007-8867-1229](https://orcid.org/0009-0007-8867-1229)               |
-| **IEEE SIGHT ISIMM** | [sight-isimm.ieee.tn](https://sight-isimm.ieee.tn/)                        |
-| **Email**            | [ziliwassim47@gmail.com](mailto\:ziliwassim47@gmail.com)                   |
-| **Academic Email**   | [wassim.zili@isimm.u-monastir.tn](mailto\:wassim.zili@isimm.u-monastir.tn) |
+E: ziliwassim47@gmail.com
+E: wassim.zili@isimm.u-monastir.tn
+M: +216 53 855 660
 
----
-
+LinkedIn | GitHub | IEEE Collabratec | IEEE Xplore | ORCID | IEEE SIGHT ISIMM
 \<p align="center">
 &#x20; \<b>“Code with purpose. Build with passion. Create impact.”\</b>
 &#x20; \<br />
