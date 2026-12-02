@@ -2,9 +2,12 @@
 
 ### Computer Science Student | Full-Stack & Mobile Developer | AI & Data Enthusiast
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=E31B23&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Digital+Solutions;Full-Stack+%26+Mobile+Development;Exploring+AI%2C+Data+%26+Business+Intelligence;Technology+for+Good+%F0%9F%8C%8D](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=E31B23\&center=true\&vCenter=true\&width=700\&lines=Building+Ideas+Into+Digital+Solutions;Full-Stack+%26+Mobile+Development;Exploring+AI%2C+Data+%26+Business+Intelligence;Technology+for+Good+%F0%9F%8C%8D)" alt="Typing SVG" /> \</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=E31B23&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Digital+Solutions;Full-Stack+%26+Mobile+Development;Exploring+AI%2C+Data+%26+Business+Intelligence;Technology+for+Good)
 
-\<p align="center">   \<a href="[https://github.com/wassimzili](https://github.com/wassimzili)">     \<img src="[https://img.shields.io/badge/GitHub-wassimzili-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-wassimzili-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/zili-wassim/](https://www.linkedin.com/in/zili-wassim/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://ieeexplore.ieee.org/author/376837484277400](https://ieeexplore.ieee.org/author/376837484277400)">     \<img src="[https://img.shields.io/badge/IEEE%20Xplore-Author-00629B?style=for-the-badge&logo=ieee](https://img.shields.io/badge/IEEE%20Xplore-Author-00629B?style=for-the-badge\&logo=ieee)" />   \</a>   \<a href="[https://orcid.org/0009-0007-8867-1229](https://orcid.org/0009-0007-8867-1229)">     \<img src="[https://img.shields.io/badge/ORCID-0009--0007--8867--1229-A6CE39?style=for-the-badge&logo=orcid](https://img.shields.io/badge/ORCID-0009--0007--8867--1229-A6CE39?style=for-the-badge\&logo=orcid)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-wassimzili-181717?style=for-the-badge&logo=github)](https://github.com/wassimzili)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/zili-wassim/)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-Author-00629B?style=for-the-badge&logo=ieee)](https://ieeexplore.ieee.org/author/376837484277400)
+[![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid)](https://orcid.org/0009-0007-8867-1229)
 
 ---
 
@@ -27,147 +30,144 @@ Beyond development, I believe technology should create opportunities, solve real
 
 ## 🛠️ Technical Arsenal
 
-| Domain                    | Technologies                                                                                |
-| ------------------------- | ------------------------------------------------------------------------------------------- |
-| **Programming Languages** | Python · C · C++ · Java · PHP · JavaScript · SQL                                            |
-| **Frontend Development**  | HTML5 · CSS3 · JavaScript · React.js                                                        |
-| **Backend Development**   | Node.js · Express.js · PHP · REST APIs                                                      |
-| **Mobile Development**    | React Native · Expo · Apache Cordova                                                        |
-| **Databases**             | MySQL · SQLite · Oracle SQL                                                                 |
-| **AI & Data**             | Artificial Intelligence · Pandas · Data Analysis · Business Intelligence · Data Warehousing |
-| **Tools & Platforms**     | Git · GitHub · VS Code · Android Studio · npm                                               |
-| **Engineering & Methods** | UML · Odoo · Agile · Scrum · DevOps Fundamentals                                            |
-| **Systems & Networks**    | Computer Networks · System Administration                                                   |
+| Domain | Technologies |
+|---|---|
+| **Programming Languages** | Python · C · C++ · Java · PHP · JavaScript · SQL |
+| **Frontend Development** | HTML5 · CSS3 · JavaScript · React.js |
+| **Backend Development** | Node.js · Express.js · PHP · REST APIs |
+| **Mobile Development** | React Native · Expo · Apache Cordova |
+| **Databases** | MySQL · SQLite · Oracle SQL |
+| **AI & Data** | Artificial Intelligence · Pandas · Data Analysis · Business Intelligence · Data Warehousing |
+| **Tools & Platforms** | Git · GitHub · VS Code · Android Studio · npm |
+| **Engineering & Methods** | UML · Odoo · Agile · Scrum · DevOps Fundamentals |
+| **Systems & Networks** | Computer Networks · System Administration |
 
-🚀 Featured Projects & Technical Innovation
+---
+
+## 🚀 Featured Projects & Technical Innovation
 
 Building solutions at the intersection of software engineering, AI, IoT and social impact.
 
-🌊 HYDRONEX — Smart Flood Detection & Water Management
+### 🌊 HYDRONEX — Smart Flood Detection & Water Management
 
-IEEE TSYP 14 · Technical Challenge
+**IEEE TSYP 14 · Technical Challenge**
 
-Team Leader of an intelligent flood detection and rainwater management solution designed to support early warning and smarter water resource management.
+**Role:** Team Leader
 
-Technologies: AI · ESP32 · LoRa · IoT Sensors · 4G Connectivity
+An intelligent flood detection and rainwater management solution designed to support early warning and smarter water resource management.
 
-🚌 Tracking Bus — Smart School Transportation
+**Technologies:** AI · ESP32 · LoRa · IoT Sensors · 4G Connectivity
+
+### 🚌 Tracking Bus — Smart School Transportation
 
 A school transportation platform combining GPS tracking and journey management to improve visibility, coordination and student transportation monitoring.
 
-Technologies: React · React Native · Node.js · MySQL
+**Technologies:** React · React Native · Node.js · MySQL
 
-🛡️ SAFE Path Tunisia — Educational Support Platform
+### 🛡️ SAFE Path Tunisia — Educational Support Platform
 
-IEEE HTB Tech4Good Programme
+**IEEE HTB Tech4Good Programme**
 
 Contributing to an educational support initiative focused on helping students through a digital platform.
 
-Role: School Relations Coordinator
+**Role:** School Relations Coordinator
 
-📚 Learno — Smart Learning Platform
+### 📚 Learno — Smart Learning Platform
 
 Contributed as part of a multidisciplinary team to an innovative learning solution combining Artificial Intelligence and IoT to enhance educational experiences.
 
-<badge>2nd Place — SIGHT Day Congress 4.0</badge>
+**Achievement:** 2nd Place — SIGHT Day Congress 4.0
 
-Focus: Artificial Intelligence · IoT · Smart Education
+**Focus:** Artificial Intelligence · IoT · Smart Education
 
-🩺 Health Care — AI-Powered Nutrition Platform
+### 🩺 Health Care — AI-Powered Nutrition Platform
 
 A digital nutrition platform designed to support personalized nutritional monitoring and intelligent health-related recommendations.
 
-Technologies: PHP · MySQL · Artificial Intelligence
+**Technologies:** PHP · MySQL · Artificial Intelligence
 
-🔐 CyberAware — Cybersecurity Awareness Platform
+### 🔐 CyberAware — Cybersecurity Awareness Platform
 
 An educational platform designed to promote cybersecurity awareness and help users understand digital threats through interactive learning experiences.
 
-Technologies: PHP · MySQL · Cybersecurity Awareness
+**Technologies:** PHP · MySQL · Cybersecurity Awareness
 
-🏛️ Leadership, IEEE & Community Engagement
+---
+
+## 🏛️ Leadership, IEEE & Community Engagement
 
 Technology is not only about writing code — it is also about leadership, collaboration and creating meaningful impact.
 
-IEEE ISIMM Student Branch
+### IEEE ISIMM Student Branch
 
-<text color="secondary" size="sm">September 2025 – Present</text>
+**September 2025 – Present**
 
-Chair — IEEE SIGHT Student Branch Group | January 2026 – Present
+- **Chair — IEEE SIGHT Student Branch Group:** January 2026 – Present
+- **Webmaster — IEEE Computer Society:** October – December 2025
+- Active member of IEEE SIGHT, Computer Society (CS), Women in Engineering (WIE), Industry Applications Society (IAS) and Engineering in Medicine & Biology Society (EMBS).
 
-Webmaster — IEEE Computer Society | October – December 2025
+**Recognition & Distinctions:**
 
-Active member of IEEE SIGHT, Computer Society (CS), Women in Engineering (WIE), Industry Applications Society (IAS) and Engineering in Medicine & Biology Society (EMBS).
+- 🏅 Best Ambassador — SIGHT Day Congress 4.0
+- 🥈 2nd Place — Technical Challenge, SIGHT Day Congress 4.0
+- 🥉 3rd Place — Non-Technical Challenge, SIGHT Day Congress 4.0
+- 🌍 UNESCO–SIGHT Ambassador
 
-Recognition & Distinctions:
+### 🌱 Club Ambassadeurs SOS
 
-🏅 Best Ambassador — SIGHT Day Congress 4.0
-
-🥈 2nd Place — Technical Challenge, SIGHT Day Congress 4.0
-
-🥉 3rd Place — Non-Technical Challenge, SIGHT Day Congress 4.0
-
-🌍 UNESCO–SIGHT Ambassador
-
-🌱 Club Ambassadeurs SOS
-
-<text color="secondary" size="sm">February 2026 – Present</text>
+**February 2026 – Present**
 
 Participating in social initiatives, community engagement and awareness-raising activities.
 
-🧠 ATCCM — Tunisian Association for Mathematical Culture
+### 🧠 ATCCM — Tunisian Association for Mathematical Culture
 
-<text color="secondary" size="sm">2015 – 2018</text>
+**2015 – 2018**
 
 Participated in mathematical competitions, logical reasoning activities and problem-solving challenges.
 
-🌊 Association Notre Grand Bleu (NGB)
+### 🌊 Association Notre Grand Bleu (NGB)
 
-<text color="secondary" size="sm">2017 – Present</text>
+**2017 – Present**
 
 Active in marine environmental protection, ocean conservation awareness and the promotion of sustainable development.
 
-🤝 Association des Jeunes Leaders
+### 🤝 Association des Jeunes Leaders
 
 Contributing to leadership development, volunteering initiatives and community-oriented activities.
 
-🌍 My Guiding Principles
+---
 
-Innovation: Exploring emerging technologies to solve real-world problems.
+## 🌍 My Guiding Principles
 
-Leadership: Empowering teams and building collaborative communities.
+- **Innovation:** Exploring emerging technologies to solve real-world problems.
+- **Leadership:** Empowering teams and building collaborative communities.
+- **Impact:** Using technology as a tool for education, sustainability and social good.
+- **Continuous Learning:** Growing through projects, research and international collaboration.
 
-Impact: Using technology as a tool for education, sustainability and social good.
-
-Continuous Learning: Growing through projects, research and international collaboration.
-
-<p align="center">
-  <b>Building technology. Empowering communities. Creating impact.</b>
-</p>
+---
 
 ## 📊 GitHub at a Glance
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=wassimzili&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=wassimzili\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" alt="Wassim's GitHub statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=wassimzili&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=wassimzili\&layout=compact\&theme=transparent\&hide_border=true)" alt="Most used programming languages" />
-\</p>
+![Wassim's GitHub Statistics](https://github-readme-stats.vercel.app/api?username=wassimzili&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=wassimzili&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=wassimzili\&theme=transparent\&hide_border=true)" alt="GitHub contribution streak" />
-\</p>
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wassimzili&layout=compact&theme=transparent&hide_border=true)
 
-🤝 Let's Connect
+![GitHub Contribution Streak](https://streak-stats.demolab.com?user=wassimzili&theme=transparent&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
 
 I'm always open to connecting with developers, researchers, IEEE members and technology enthusiasts to exchange ideas, collaborate and create meaningful impact.
 
-E: ziliwassim47@gmail.com
-E: wassim.zili@isimm.u-monastir.tn
-M: +216 53 855 660
+**E:** [ziliwassim47@gmail.com](mailto:ziliwassim47@gmail.com)  
+**E:** [wassim.zili@isimm.u-monastir.tn](mailto:wassim.zili@isimm.u-monastir.tn)  
+**M:** +216 53 855 660
 
-LinkedIn | GitHub | IEEE Collabratec | IEEE Xplore | ORCID | IEEE SIGHT ISIMM
-\<p align="center">
-&#x20; \<b>“Code with purpose. Build with passion. Create impact.”\</b>
-&#x20; \<br />
-&#x20; \<br />
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=wassimzili&style=flat-square&color=E31B23](https://komarev.com/ghpvc/?username=wassimzili\&style=flat-square\&color=E31B23)" alt="Profile views" />
-\</p>
+[**LinkedIn**](https://www.linkedin.com/in/zili-wassim/) | [**GitHub**](https://github.com/wassimzili) | [**IEEE Collabratec**](https://ieee-collabratec.ieee.org/app/p/WassimZili1165123) | [**IEEE Xplore**](https://ieeexplore.ieee.org/author/376837484277400) | [**ORCID**](https://orcid.org/0009-0007-8867-1229) | [**IEEE SIGHT ISIMM**](https://sight-isimm.ieee.tn/)
+
+---
+
+**Building technology. Empowering communities. Creating impact.**
+
+![Profile Views](https://komarev.com/ghpvc/?username=wassimzili&style=flat-square&color=E31B23)
