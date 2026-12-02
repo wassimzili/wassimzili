@@ -24,7 +24,7 @@ Beyond development, I believe technology should create opportunities, solve real
 - 🤖 **Exploration:** Artificial Intelligence, Data Analytics & Business Intelligence
 - 🏛️ **Leadership:** IEEE SIGHT ISIMM Student Branch Group Chair
 - 🌍 **Community:** UNESCO–SIGHT Ambassador
-- ⚡ **Professional Role:** IEEE Computer Society Webmaster
+- ⚡ **Professional Role:** IEEE SIGHT ISIMM Student Branch Group Chair
 - 🎯 **Currently seeking:** A 2-month Final-Year Project Internship (PFE) in Full-Stack Development, Mobile Development, AI, BI or Data
 - 📍 **Location:** Monastir, Tunisia
 
@@ -74,7 +74,7 @@ Contributing to an educational support initiative focused on helping students th
 
 ### 📚 Learno — Smart Learning Platform
 
-Contributed as part of a multidisciplinary team to an innovative learning solution combining Artificial Intelligence and IoT to enhance educational experiences.
+Joined the project team during the SIGHT Day Congress 4.0, where I observed their work, explored their AI- and IoT-based learning solution, and gained insights into its design and educational applications.
 
 **Achievement:** 2nd Place — SIGHT Day Congress 4.0
 
@@ -105,6 +105,12 @@ Technology is not only about writing code — it is also about leadership, colla
 - **Chair — IEEE SIGHT Student Branch Group:** January 2026 – Present
 - **Webmaster — IEEE Computer Society:** October – December 2025
 - Active member of IEEE SIGHT, Computer Society (CS), Women in Engineering (WIE), Industry Applications Society (IAS) and Engineering in Medicine & Biology Society (EMBS).
+- 
+## 🏅 Certifications & Digital Badges
+
+[![Credential.net](https://img.shields.io/badge/Credential.net-View%20My%20Badges-blue?style=for-the-badge)](https://www.credential.net/profile/wassimzili409834/wallet)
+
+Explore my digital credentials and verified achievements.
 
 **Recognition & Distinctions:**
 
